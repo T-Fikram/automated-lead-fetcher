@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nama": "Leanne Graham",
+    "email": "Sincere@april.biz",
+    "perusahaan": "Romaguera-Crona"
+  },
+  {
+    "id": 2,
+    "nama": "Ervin Howell",
+    "email": "Shanna@melissa.tv",
+    "perusahaan": "Deckow-Crist"
+  },
+  {
+    "id": 3,
+    "nama": "Clementine Bauch",
+    "email": "Nathan@yesenia.net",
+    "perusahaan": "Romaguera-Jacobson"
+  },
+  {
+    "id": 4,
+    "nama": "Patricia Lebsack",
+    "email": "Julianne.OConner@kory.org",
+    "perusahaan": "Robel-Corkery"
+  },
+  {
+    "id": 5,
+    "nama": "Chelsey Dietrich",
+    "email": "Lucio_Hettinger@annie.ca",
+    "perusahaan": "Keebler LLC"
+  }
+]
